@@ -1,0 +1,44 @@
+{
+  "label": "THE TEAM",
+  "title": "Six people,",
+  "accent": "one mission.",
+  "text": "KapItBangon is built by a small team that believes communities rise faster when we show up together.",
+  "members": [
+    {
+      "name": "Aesaiah Marion B. Datu",
+      "role": "Founder & Web Developer",
+      "bio": "Leads the project and builds the website, turning care for Filipino communities into something people can act on.",
+      "photo": "sey"
+    },
+    {
+      "name": "Maria Clara Reyes",
+      "role": "Project Coordinator",
+      "bio": "Keeps timelines, volunteers and partners aligned so every relief effort moves from plan to action smoothly.",
+      "photo": ""
+    },
+    {
+      "name": "Juan Miguel Santos",
+      "role": "Community Outreach Lead",
+      "bio": "Connects with barangay leaders and local groups to understand what each community needs most after a disaster.",
+      "photo": ""
+    },
+    {
+      "name": "Angelica Mae Cruz",
+      "role": "Content & Communications",
+      "bio": "Tells the stories behind the work and keeps supporters informed with clear, honest updates.",
+      "photo": ""
+    },
+    {
+      "name": "Paolo Gabriel Mendoza",
+      "role": "Design & Media",
+      "bio": "Shapes the project's look and feel, from posters and social posts to photos and video from the field.",
+      "photo": ""
+    },
+    {
+      "name": "Isabel Joy Villanueva",
+      "role": "Partnerships & Fundraising",
+      "bio": "Builds relationships with sponsors and organizations and makes sure every donation is put to good use.",
+      "photo": ""
+    }
+  ]
+}
